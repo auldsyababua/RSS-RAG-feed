@@ -1,0 +1,30 @@
+groups:
+  - id: ai-dev
+    title: "AI Dev"
+  - id: tech
+    title: "Technology"
+  - id: news
+    title: "News"
+
+sources:
+  - id: dwarkesh
+    type: rss
+    group: ai-dev
+    url: "https://www.dwarkeshpatel.com/feed"
+
+  # Example YouTube channel
+  # - id: some-youtube-channel
+  #   type: youtube_channel
+  #   group: ai-dev
+  #   url: "https://www.youtube.com/@SomeCreator"
+
+  # Example web source
+  # - id: some-blog
+  #   type: web
+  #   group: tech
+  #   url: "https://example.com/blog"
+
+polling:
+  interval_minutes: 30
+  backfill:
+    max_items_per_source: 50

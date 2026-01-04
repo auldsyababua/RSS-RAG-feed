@@ -1,0 +1,28 @@
+{
+  "name": "@rag-feeds/skills",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@rag-feeds/config": "workspace:*",
+    "@rag-feeds/core": "workspace:*",
+    "@rag-feeds/observability": "workspace:*",
+    "bullmq": "^5.1.0",
+    "yaml": "^2.3.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}

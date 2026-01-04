@@ -1,0 +1,19 @@
+rules:
+  - match:
+      host: "youtube.com"
+    handler: "youtube"
+
+  - match:
+      host: "youtu.be"
+    handler: "youtube"
+
+  - match:
+      host: "substack.com"
+    handler: "web_readability"
+
+  - match:
+      regex: "(feed|rss|atom)"
+    handler: "rss"
+
+defaults:
+  group: "ai-dev"

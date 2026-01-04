@@ -1,0 +1,26 @@
+{
+  "name": "@rag-feeds/worker",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/worker.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/worker.ts",
+    "start": "node dist/worker.js"
+  },
+  "dependencies": {
+    "@rag-feeds/chunking": "workspace:*",
+    "@rag-feeds/config": "workspace:*",
+    "@rag-feeds/core": "workspace:*",
+    "@rag-feeds/fetchers": "workspace:*",
+    "@rag-feeds/observability": "workspace:*",
+    "@rag-feeds/qdrant": "workspace:*",
+    "better-sqlite3": "^9.4.0",
+    "bullmq": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

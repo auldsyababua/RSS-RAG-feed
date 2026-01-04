@@ -1,0 +1,20 @@
+{
+  "name": "@rag-feeds/scheduler",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/scheduler.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/scheduler.ts",
+    "start": "node dist/scheduler.js"
+  },
+  "dependencies": {
+    "@rag-feeds/config": "workspace:*",
+    "@rag-feeds/observability": "workspace:*",
+    "bullmq": "^5.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

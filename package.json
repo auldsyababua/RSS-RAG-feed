@@ -1,0 +1,24 @@
+{
+  "name": "rag-feeds",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local ingestion + Qdrant corpus + cited RAG chatbot",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "validate": "tsx scripts/validate.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "backfill": "tsx scripts/backfill.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
